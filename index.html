@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <meta name="description" content="The official discord.sr documentation: build Discord bots with a small, approachable JavaScript API.">
+  <title>discord.sr — Documentation</title>
+  <link rel="icon" type="image/svg+xml" href="assets/emblem.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Documentation navigation">
+      <a class="brand" href="#overview" aria-label="discord.sr documentation home">
+        <img class="brand-mark" src="assets/emblem.svg" alt="">
+        <span class="brand-copy"><strong>discord.sr</strong><small>BOT TOOLKIT</small></span>
+      </a>
+
+      <button class="search-trigger" id="search-trigger" type="button" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+        <span>Search documentation</span><kbd>⌘ K</kbd>
+      </button>
+
+      <nav class="sidebar-nav" id="sidebar-nav"></nav>
+      <div class="sidebar-bottom">
+        <div class="status-line"><span class="status-dot"></span><span>Early access</span><span class="version-tag">v0.1.0</span></div>
+      </div>
+    </aside>
+
+    <div class="sidebar-scrim" id="sidebar-scrim"></div>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="icon-button menu-button" id="menu-button" type="button" aria-label="Open navigation">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        </button>
+        <div class="breadcrumbs" id="breadcrumbs"><span>Docs</span><span class="crumb-slash">/</span><strong>Overview</strong></div>
+        <div class="topbar-actions">
+          <a class="top-link" href="https://discord.com/developers/docs/intro" target="_blank" rel="noreferrer">Discord API <span>↗</span></a>
+          <button class="icon-button theme-button" id="theme-button" type="button" aria-label="Toggle color theme">
+            <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="doc-frame">
+        <article class="doc-content" id="doc-content" tabindex="-1"></article>
+        <aside class="toc-panel" id="toc-panel" aria-label="On this page">
+          <p class="toc-heading">ON THIS PAGE</p>
+          <nav id="toc-nav"></nav>
+        </aside>
+      </div>
+      <footer class="site-footer"><span>Made for bot builders, by bot builders.</span><span>discord.sr <i>·</i> Documentation</span></footer>
+    </main>
+  </div>
+
+  <div class="search-backdrop" id="search-backdrop" hidden>
+    <section class="search-dialog" role="dialog" aria-modal="true" aria-labelledby="search-title">
+      <h2 class="visually-hidden" id="search-title">Search docs</h2>
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+        <input id="search-input" type="search" placeholder="Search guides, methods, and helpers..." autocomplete="off">
+        <kbd>ESC</kbd>
+      </div>
+      <div class="search-results" id="search-results" role="listbox"></div>
+      <div class="search-hint"><span>↑ ↓ navigate</span><span>↵ open</span><span>esc close</span></div>
+    </section>
+  </div>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">discord.sr emblem</title>
+  <desc id="desc">A bright mascot and code mark framed by a violet orbital ring.</desc>
+  <defs>
+    <linearGradient id="orbital" x1=".08" y1=".15" x2=".9" y2=".92">
+      <stop stop-color="#fff"/>
+      <stop offset=".48" stop-color="#bdbdc6"/>
+      <stop offset="1" stop-color="#666a7d"/>
+    </linearGradient>
+    <linearGradient id="body" x1=".18" y1=".12" x2=".85" y2=".95">
+      <stop stop-color="#fff"/>
+      <stop offset=".72" stop-color="#e8e8ed"/>
+      <stop offset="1" stop-color="#bfc1d1"/>
+    </linearGradient>
+    <linearGradient id="violet" x1=".05" y1=".05" x2=".95" y2=".95">
+      <stop stop-color="#a779ff"/>
+      <stop offset=".55" stop-color="#7247ff"/>
+      <stop offset="1" stop-color="#542de0"/>
+    </linearGradient>
+    <filter id="shade" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="8" dy="18" stdDeviation="13" flood-color="#463077" flood-opacity=".42"/>
+    </filter>
+  </defs>
+  <ellipse cx="257" cy="257" rx="214" ry="101" transform="rotate(-29 257 257)" fill="none" stroke="#34323e" stroke-width="28" opacity=".8"/>
+  <path d="M69 331c17-76 41-127 85-161 23-18 50-26 83-24 34-21 82-21 116 0 41 2 76 18 98 50 23 34 35 79 42 129-26 31-58 52-94 62l-22-30c-36 15-92 23-145 16-23-3-45-8-64-17l-26 31c-34-12-61-31-73-56z" fill="#16151b" opacity=".7" filter="url(#shade)" transform="translate(0 11)"/>
+  <path d="M62 320c16-73 40-122 84-156 23-18 51-26 83-24 35-21 82-21 117 0 40 2 75 18 97 49 23 33 35 77 42 125-26 30-58 51-94 61l-22-29c-36 14-92 21-145 15-23-3-45-8-64-16l-25 30c-35-12-61-31-73-55z" fill="url(#body)"/>
+  <path d="M85 324c-21-26-33-57-37-89-3-22 1-41 12-55 14-18 36-26 64-24l40 6-14 40c-22 29-34 70-41 121z" fill="url(#body)"/>
+  <path d="M425 320c20-25 32-56 36-87 3-22-1-40-12-54-14-17-35-25-63-23l-39 6 14 39c21 29 33 68 40 118z" fill="url(#body)"/>
+  <ellipse cx="194" cy="250" rx="25" ry="34" fill="#17161c"/>
+  <ellipse cx="320" cy="250" rx="25" ry="34" fill="#17161c"/>
+  <path d="M207 293c25 15 69 17 96 1" fill="none" stroke="#292731" stroke-width="13" stroke-linecap="round"/>
+  <path d="M74 332c-42 7-63 2-65-13-3-21 38-54 106-87" fill="none" stroke="url(#orbital)" stroke-width="17" stroke-linecap="round"/>
+  <path d="M394 138c41-24 84-38 103-27 17 10 2 41-20 68" fill="none" stroke="url(#orbital)" stroke-width="16" stroke-linecap="round"/>
+  <path d="M427 111c3 23 14 35 38 39-24 4-35 16-38 39-4-23-16-35-39-39 23-4 35-16 39-39z" fill="#fff"/>
+  <g transform="translate(294 300)" fill="url(#violet)">
+    <path d="m22 11-27 23 27 23-10 12-41-35L12 0z"/>
+    <path d="m82 11 27 23-27 23 10 12 41-35L92 0z"/>
+    <path d="m72-3 15 5-39 78-15-6z"/>
+  </g>
+</svg>
